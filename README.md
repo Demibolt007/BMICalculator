@@ -1,13 +1,13 @@
 # BMI Calculator (Metric)
 
-A simple and personalized **Body Mass Index (BMI) Calculator** built in Python.  
+A simple and personalised **Body Mass Index (BMI) Calculator** built in Python.  
 This program helps users determine their BMI, understand their weight category, and receive feedback based on the **World Health Organization (WHO)** classification standards.
 
 ---
 
 ## Description
 The **BMI Calculator (Metric)** allows users to input their name, age, weight (in kilograms), and height (in centimeters) to calculate their Body Mass Index (BMI).  
-It then classifies the result into one of six WHO standard categories — from *Underweight* to *Morbidly Obese* — and provides personalized feedback for each range.  
+It then classifies the result into one of six WHO standard categories — from *Underweight* to *Morbidly Obese* — and provides personalised feedback for each range.  
 
 This project was built as a beginner-friendly Python application that demonstrates:
 - Input handling
@@ -67,10 +67,7 @@ Thank you for using the BMI Calculator!
 ---
 
 ## How to Run
-### Prerequisites
-- Python 3.7 or higher installed on your system
 
-### Steps
 1. Clone this repository:
    ```bash
    git clone https://github.com/Demibolt007/BMICalculator.git
@@ -79,7 +76,7 @@ Thank you for using the BMI Calculator!
    cd BMI-Calculator
 3. Run the script:
    ```bash
-   python bmi_calculator.py
+   python bmi_calculator.ipynb
 
 ---
 
