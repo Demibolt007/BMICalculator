@@ -30,7 +30,7 @@ This project was built as a beginner-friendly Python application that demonstrat
 ---
 
 ## Sample Output
-```bash
+```
 ======================================================
          Welcome to Your Personal BMI Checker
 ======================================================
